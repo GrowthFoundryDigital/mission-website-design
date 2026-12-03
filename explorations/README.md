@@ -415,3 +415,7 @@ By request: no decorative shape on H2 is lime any more. The lime outlines and sm
 
 By request, the phone call button beside "Schedule a free consultation" in each lane's closing call to action is gone: G3's "(203) 227-9475" link, C3's and J's "Call (203) 227-9475" buttons, and K's "Call (203) 227-9475" button (H2's went earlier the same day), desktop and mobile. The number is still listed in each footer's contact details, and D3's contact form keeps its "Or call (203) 227-9475" line (D3 had no call button). `tools/lane-k-gen.py` has the change. Mobile continued boards: C3 5,915, G3 5,757, J 5,743, K 3,098; C3 desktop continued board 1,408. Also: H2's header logo is a little smaller, 34 px tall on desktop (was 40) and 27 px on mobile (was 30).
 
+
+## Lane J2 (3 Dec)
+
+By request, an exact copy of Lane H2 as it stood on 3 Dec: the same content, layout, photos, shapes and review switches (Photos, Divider, Blue, Shapes, buttons), with the same defaults. It is a new row at the bottom of the canvas: `lane-j2-home.dc.html` (desktop, 8,000 px plus a 3,687 px continued board) and `lane-j2-home-mobile.dc.html` (8,000 + 8,000 + 1,055 px). Its review switches use their own channel (`mission-buttons-lane-j2`), so changing a switch on J2 does not change H2, and from here J2 and H2 can be edited separately. Not on the review site yet.
