@@ -31,5 +31,5 @@ The Worker is renamed `gf-design-review` in `wrangler.jsonc` (by request, after 
 
 ## Overview: three lanes (3 Dec)
 
-By request, the Overview now shows only C3, H2 and J (`NOT_IN_OVERVIEW` in `index.html`). D3, G3 and K are still in the lane switcher and open as before.
+By request, the Overview now shows only C3, H2 and J (`NOT_IN_OVERVIEW` in `index.html`). D3, G3 and K are still in the lane switcher and open as before. The same day, Lane J2 (a copy of H2) joined both the lane switcher and the Overview, after J: pages `pages/j2-desktop.html` and `j2-mobile.html`, lane key `j2` with no version suffix. Comment pins on J2 are anchored as `J2 desktop @x,y` and matched on lane and version together, so they don't collide with J's.
 

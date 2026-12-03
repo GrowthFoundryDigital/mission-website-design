@@ -78,7 +78,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .ov-intro { max-width: 1272px; width: 100%; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
 .ov-intro h1 { margin: 0; font: 700 18px/1.3 var(--font-ui); }
 .ov-intro p { margin: 0; color: var(--muted); font-size: 13.5px; }
-.ov-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: 24px; }
+.ov-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 300px)); justify-content: center; gap: 24px; }
 .ov-col { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
 .ov-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .ov-head b { display: block; font: 700 16px/1.2 var(--font-ui); }
@@ -113,8 +113,8 @@ body.cmt-on .ov:not([hidden]) ~ .ov-note { display: block; }
     <a class="open" id="open" href="pages/d3-desktop.html" target="_blank" rel="noopener">Open full page <span aria-hidden="true">↗</span></a>
   </div>
 </header>
-<section class="ov" id="ov" aria-label="Overview of three designs" hidden>
-  <div class="ov-intro"><h1>Three homepage directions</h1><p>Scroll any column to compare. Click a design to open it full size.</p></div>
+<section class="ov" id="ov" aria-label="Overview of four designs" hidden>
+  <div class="ov-intro"><h1>Four homepage directions</h1><p>Scroll any column to compare. Click a design to open it full size.</p></div>
   <div class="ov-grid" id="ov-grid"></div>
 </section>
 <p class="ov-note" id="ov-note">To leave a comment, open a design first.</p>
@@ -134,15 +134,16 @@ body.cmt-on .ov:not([hidden]) ~ .ov-note { display: block; }
     c: 'Navy, ice blue and lime, with a photo hero',
     h: 'Electric Blue and near-black, with angled geometry',
     j: 'Round 2: H2 and C3 blended, no shapes',
+    j2: 'A copy of H2 (3 Dec), to take in its own direction',
     k: 'Navy and light blue, slanted condensed headlines, mountain photography'
   };
-  var VER = { d: '3', g: '3', c: '3', h: '2', j: '', k: '' };
+  var VER = { d: '3', g: '3', c: '3', h: '2', j: '', j2: '', k: '' };  // j2: Lane J2 (3 Dec), its name is the key itself
   var DEVICES = { desktop: { w: 1440, label: 'Desktop' }, mobile: { w: 390, label: 'Mobile' } };
   // The overview is the landing view, always (9 Nov, by request; D3 was the landing view briefly). The address does not remember
   // the design on show: an ending such as #j-desktop, left by a reload, a bookmark or a copied link, is ignored and cleared
   var state = { lane: 'o', ver: '', dev: window.innerWidth < 700 ? 'mobile' : 'desktop' };
   // lanes left out of the overview: none since 12 Nov, when J joined the overview at the end, by request (it was left out on 9 Nov)
-  var NOT_IN_OVERVIEW = { d: true, g: true, k: true };  // 3 Dec, by request: the Overview shows C3, H2 and J; D3, G3 and K stay in the lane switcher
+  var NOT_IN_OVERVIEW = { d: true, g: true, k: true };  // 3 Dec, by request: the Overview shows C3, H2, J and J2; D3, G3 and K stay in the lane switcher
 
   function seg(el, items, key) {
     el.innerHTML = '';
@@ -250,7 +251,7 @@ body.cmt-on .ov:not([hidden]) ~ .ov-note { display: block; }
   // for the comment layer below: which design is showing, and a way to switch to another
   window.reviewView = {
     current: function () { return { lane: state.lane, ver: state.lane === 'o' ? '' : state.ver, dev: state.dev }; },
-    go: function (lane, dev) { if (VER[lane]) { state.lane = lane; state.dev = dev; render(); } },
+    go: function (lane, dev) { if (lane in VER) { state.lane = lane; state.dev = dev; render(); } },
     LANES: VER
   };
 })();
@@ -306,7 +307,7 @@ body.cmt-on .ov:not([hidden]) ~ .ov-note { display: block; }
     var cur = window.reviewView.current(), map = {};
     threads.forEach(function (t) {
       var m = RE.exec(t.anchor);
-      map[t.id] = (m && m[1].toLowerCase() === cur.lane && m[2] === cur.ver && m[3] === cur.dev) ? toPage(+m[4], +m[5]) : null;
+      map[t.id] = (m && (m[1] + m[2]).toLowerCase() === cur.lane + cur.ver && m[3] === cur.dev) ? toPage(+m[4], +m[5]) : null;
     });
     if (pending) map.composer = toPage(pending.x, pending.y);
     ctl.placed(map);
@@ -344,10 +345,10 @@ body.cmt-on .ov:not([hidden]) ~ .ov-note { display: block; }
         reveal: function (id) {
           var t = threads.filter(function (x) { return x.id === id; })[0], m = t && RE.exec(t.anchor);
           if (!m) return;
-          var cur = window.reviewView.current(), lane = m[1].toLowerCase(), y = +m[5];
+          var cur = window.reviewView.current(), id = (m[1] + m[2]).toLowerCase(), lane = (id in window.reviewView.LANES) ? id : m[1].toLowerCase(), y = +m[5];
           function scrollTo() { var w = win(); if (w) w.scrollTo({ top: Math.max(0, y - 220), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); setTimeout(report, 450); }
           if (cur.lane === lane && cur.dev === m[3]) scrollTo();
-          else if (view.getAttribute('src') === 'pages/' + lane + m[2] + '-' + m[3] + '.html') { window.reviewView.go(lane, m[3]); setTimeout(scrollTo, 300); }
+          else if (view.getAttribute('src') === 'pages/' + id + '-' + m[3] + '.html') { window.reviewView.go(lane, m[3]); setTimeout(scrollTo, 300); }
           else { view.addEventListener('load', function once() { view.removeEventListener('load', once); setTimeout(scrollTo, 300); }); window.reviewView.go(lane, m[3]); }
         }
       });
