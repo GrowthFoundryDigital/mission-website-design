@@ -427,4 +427,5 @@ By request, an exact copy of Lane H2 as it stood on 3 Dec: the same content, lay
 - **J2 "A specialist team" list (3 Dec, by request):** the four strengths (Keeping track of stock, What each job really costs, Selling in more than one place online, More than one company) were a 2 × 2 grid where some wrapped to two lines; they are now one column, each on one line, desktop and mobile. Heights: desktop 11,761 (continued board 3,761), mobile 17,377 (second continued board 1,377).
 - **J2 Intuit heading (3 Dec, by request):** "Proof you can look up yourself." is now "QuickBooks certified." (J2 only). Mobile now 17,342 (second continued board 1,342); desktop unchanged.
 - **J2 blog heading (3 Dec, by request):** "Simple answers to the questions we hear most." is now "Articles". Heights: desktop 11,705 (continued board 3,705), mobile 17,271 (second continued board 1,271).
+- **J2 footer social buttons (3 Dec, by request):** the three text links are now white rounded buttons (14px radius, 48px tall) with dark icons: Facebook, MISSION LinkedIn, and a wider LinkedIn button labelled Bernard Roesch. Lime on hover. Mobile now 17,272 (second continued board 1,272).
 
