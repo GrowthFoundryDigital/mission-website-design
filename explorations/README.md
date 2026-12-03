@@ -419,3 +419,5 @@ By request, the phone call button beside "Schedule a free consultation" in each 
 ## Lane J2 (3 Dec)
 
 By request, an exact copy of Lane H2 as it stood on 3 Dec: the same content, layout, photos, shapes and review switches (Photos, Divider, Blue, Shapes, buttons), with the same defaults. It is a new row at the bottom of the canvas: `lane-j2-home.dc.html` (desktop, 8,000 px plus a 3,687 px continued board) and `lane-j2-home-mobile.dc.html` (8,000 + 8,000 + 1,055 px). Its review switches use their own channel (`mission-buttons-lane-j2`), so changing a switch on J2 does not change H2, and from here J2 and H2 can be edited separately. On the review site since 3 Dec, in the lane switcher and the Overview (by request).
+- **J2 fonts (3 Dec, by request):** J2 now uses Lane J's fonts: Plus Jakarta Sans throughout (J's default "C3" font setting), with headings at weight 800 and tight tracking; the review bar keeps its own font. The heavier headline is wider, so the J2 desktop hero headline is 76 px (H2's is 84) to keep "Complex books." clear of the angled photo edge. Heights: desktop 11,636 (continued board 3,636), mobile 17,104 (second continued board 1,104).
+
