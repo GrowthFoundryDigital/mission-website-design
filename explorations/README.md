@@ -428,4 +428,5 @@ By request, an exact copy of Lane H2 as it stood on 3 Dec: the same content, lay
 - **J2 Intuit heading (3 Dec, by request):** "Proof you can look up yourself." is now "QuickBooks certified." (J2 only). Mobile now 17,342 (second continued board 1,342); desktop unchanged.
 - **J2 blog heading (3 Dec, by request):** "Simple answers to the questions we hear most." is now "Articles". Heights: desktop 11,705 (continued board 3,705), mobile 17,271 (second continued board 1,271).
 - **J2 footer social buttons (3 Dec, by request):** the three text links are now white rounded buttons (14px radius, 48px tall) with dark icons: Facebook, MISSION LinkedIn, and a wider LinkedIn button labelled Bernard Roesch. Lime on hover. Mobile now 17,272 (second continued board 1,272).
+- **J2 construction photo (4 Dec, supplied):** the construction photo (hero Construction option and the Construction industry card) is now `assets/photos/construction-crew-plans.webp` (two crew members marking up plans; canvas blob `21ee8814598c92dd680bca0306a42c3a`). J2 only; other lanes keep `construction-plans-review-2.webp`.
 
