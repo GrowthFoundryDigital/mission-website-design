@@ -211,11 +211,11 @@ body{margin:0;background:#101419}
 @media (prefers-reduced-motion: reduce){.lh .hv-ind::after{transition:none}}
 @media (max-width: 600px){.lh .hv-ind{padding-right:0 !important}.lh .hv-ind::after{display:none}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-/* headline slot reel (4 Dec): the phrases sit stacked on one line; on each roll the current one rises and fades out
-   completely while the next rises in from below (no clipping window, so no hard edge) */
+/* headline slot reel (4 Dec): the phrases sit stacked on one line, as faces of a drum; on each roll the drum turns
+   toward the viewer, so the current phrase tips up over the top and the next rolls up from underneath (no clipping window) */
 .lh .slot{display:block;position:relative;height:1.32em;margin:-.17em 0 -.17em}
-.lh .slot-reel{position:absolute;inset:0}
-.lh .slot-reel>span{position:absolute;left:0;top:0;height:1.32em;line-height:1.32em;white-space:nowrap;opacity:0;will-change:transform,opacity}
+.lh .slot-reel{position:absolute;inset:0;perspective:5em}
+.lh .slot-reel>span{position:absolute;left:0;top:0;height:1.32em;line-height:1.32em;white-space:nowrap;opacity:0;transform-origin:50% 50% -.66em;backface-visibility:hidden;will-change:transform,opacity}
 .lh .slot-reel>span.on{opacity:1}
 </style>
 
@@ -609,8 +609,8 @@ class Component extends DCLogic {
     this.slotTimer = setTimeout(() => this.rollNext(), secs * 1000);
   }
   rollNext() {
-    // slot-machine roll: the current phrase pulls back a touch, then rises, blurs and fades out completely;
-    // the next rises in from below, sharpens and lands with a slight overshoot
+    // slot-machine roll on a drum: a small tug back, then the drum turns toward the viewer; the current phrase tips up
+    // over the top (dimming, then gone edge-on) while the next rolls up from underneath and settles with a slight overshoot
     const reel = this.reel;
     if (!reel || !reel.children.length || !reel.children[0].animate) return;
     const items = reel.children;
@@ -618,16 +618,18 @@ class Component extends DCLogic {
     const out = items[from], inn = items[to];
     const ms = parseFloat((this.state && this.state.roll) || '1') * 1000;
     this.rolling = true;
-    // the outgoing phrase leaves over the first 55% of the roll; the next one starts at 35% and finishes it
+    // both faces share one timing, so they turn together like one drum (each face pivots on the drum's axis, .66em behind it)
+    const timing = { duration: ms, easing: 'cubic-bezier(.5,-0.35,.3,1.3)', fill: 'forwards' };
     const a1 = out.animate([
-      { transform: 'translateY(0em)', opacity: 1, filter: 'blur(0px)' },
-      { transform: 'translateY(-0.6em)', opacity: 0, filter: 'blur(4px)' }
-    ], { duration: ms * 0.55, easing: 'cubic-bezier(.5,-0.4,.75,.6)', fill: 'forwards' });
+      { transform: 'rotateX(0deg)', opacity: 1, filter: 'blur(0px) brightness(1)' },
+      { opacity: 0.7, filter: 'blur(1.5px) brightness(.75)', offset: 0.5 },
+      { transform: 'rotateX(90deg)', opacity: 0, filter: 'blur(2px) brightness(.55)' }
+    ], timing);
     const a2 = inn.animate([
-      { transform: 'translateY(0.6em)', opacity: 0, filter: 'blur(4px)' },
-      { opacity: 1, filter: 'blur(0px)', offset: 0.6 },
-      { transform: 'translateY(0em)', opacity: 1, filter: 'blur(0px)' }
-    ], { duration: ms * 0.65, delay: ms * 0.35, easing: 'cubic-bezier(.3,0,.25,1.35)', fill: 'both' });
+      { transform: 'rotateX(-90deg)', opacity: 0, filter: 'blur(2px) brightness(.55)' },
+      { opacity: 0.7, filter: 'blur(1.5px) brightness(.75)', offset: 0.5 },
+      { transform: 'rotateX(0deg)', opacity: 1, filter: 'blur(0px) brightness(1)' }
+    ], timing);
     this.slotAnim = [a1, a2];
     a2.onfinish = () => {
       out.classList.remove('on');
