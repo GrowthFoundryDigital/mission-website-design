@@ -445,4 +445,8 @@ By request, an exact copy of Lane H2 as it stood on 3 Dec: the same content, lay
   - New review switches: **Hold** 2s / 3s (default) / 4s / 5s and **Roll** 0.5s / 1s (default) / 1.5s, shared between the desktop and mobile boards.
   - Removed review switches, fixed at the chosen values: button colour (lime green), photos (ecommerce), blue (Electric), shapes (on). The Divider switch stays.
   - Heights: desktop 11,769 (continued board 3,769); mobile 17,183 (second continued board 1,183; the shorter review bar wraps less).
+- **J2 slot headline, round 2 (4 Dec, by request):**
+  - Divider switch removed (stays Left). The review bar now has only **Hold** (2s default, 3s, 4s, 5s) and **Roll** (0.5s, 1s default, 1.5s).
+  - The roll no longer clips at a window edge. The phrases sit stacked on one line with no clipping; on each roll the current phrase pulls back a touch, then rises 0.6em, blurs and fades out completely over the first 55% of the roll, and the next rises in from 0.6em below, sharpens and lands with a slight overshoot over the last 65% (they overlap from 35% to 55%).
+  - Heights: desktop 11,769; mobile 17,139 (second continued board 1,139).
 
