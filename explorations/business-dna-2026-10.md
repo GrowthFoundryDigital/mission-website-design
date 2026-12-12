@@ -13,7 +13,7 @@ Last updated: October 2026
 - **Legal name:** Mission Consulting Group LLC (contracts and official use only)
 - **Names we never use:** "MISSION Accounting," "Mission QuickBooks"
 - **What we do:** Outsourced bookkeeping and accounting, fractional CFO services, and QuickBooks setup, migration, custom reporting, training and support.
-- **Who we serve:** Established small and mid-sized businesses nationwide, typically $1M–$10M in annual revenue, most already running QuickBooks.
+- **Who we serve:** See ICP.
 - **Service area:** Nationwide, fully remote, US only. In-person meetings by arrangement.
 
 ## Company Facts
@@ -36,30 +36,31 @@ Last updated: October 2026
 - **Website:** missionaccountinghelp.com
 - **Blog:** 300+ articles on QuickBooks, bookkeeping, accounting and financial planning
 - **Podcast feed:** [missionaccountinghelp.com/feed/podcast](http://missionaccountinghelp.com/feed/podcast)
-- **MISSION LinkedIn:** [https://www.linkedin.com/company/mission-quickbooks/home/](https://www.linkedin.com/company/mission-quickbooks/home/)
-- **Bernard's LinkedIn:** [https://www.linkedin.com/in/bernard-roesch/](https://www.linkedin.com/in/bernard-roesch/)
-- **Facebook Profile:** [https://www.facebook.com/MissionAccounting/](https://www.facebook.com/MissionAccounting/)
+- **MISSION LinkedIn (company page):** [https://www.linkedin.com/company/mission-quickbooks/](https://www.linkedin.com/company/mission-quickbooks/) (linked in the website footer)
+- **Bernard's LinkedIn:** [https://www.linkedin.com/in/bernard-roesch/](https://www.linkedin.com/in/bernard-roesch/) (much more active than the company page; linked from his website bio)
+- **Facebook page:** [https://www.facebook.com/MissionAccounting/](https://www.facebook.com/MissionAccounting/)
+- **Planned update (agreed Nov 24, 2026):** both company pages will use the name "MISSION" and link to https://missionaccountinghelp.com. Growth Foundry makes the change after MISSION gives admin access.
 - **Partner Program:** missionaccountinghelp.com/partners
 - **Google reviews:** 31 (as of Oct 2026)
 - **QuickBooks ProAdvisor profile:** About 50 client reviews (Intuit is renaming ProAdvisor to ProPartner by January 2027)
 
 ## Leadership
 
-- **Bernard P. Roesch:** Co-founder and Managing Partner
+- **Bernard P. Roesch:** Founder and Managing Partner
 - **Carol A. Onorato:** Director of Operations
-- **Robert (Rob) James:** Prospect pipeline, new-client onboarding and marketing
+- **Robert (Rob) James:** Business development, new-client onboarding, technology and marketing
 
 ## Leadership Credentials
 
 ### Bernard P. Roesch
 
-- **Role:** Co-founder and Managing Partner
+- **Role:** Founder and Managing Partner
 - **Education:** MBA, Harvard Business School (Finance and Operations Management)
 - **Education:** Undergraduate degree, École Polytechnique (Math and Physics)
-- **Experience:** 20+ years of consulting
-- **Industry background:** Manufacturing and defense
-- **Certifications:** Multiple Intuit QuickBooks ProAdvisor certifications, including Elite-tier QuickBooks ProAdvisor
-- **Specialties:** Integrated performance measures, long-term forecasting, cash-flow valuation, QuickBooks in complex environments
+- **Experience:** 20+ years of consulting on QuickBooks, accounting and financial modeling. His financial modeling work came before he focused on QuickBooks. MISSION does not offer financial modeling as a service today.
+- **Industry background:** Manufacturing and defense. This gives him a practical understanding of how operations run: job costing, timesheets, inventory, shipping and purchase orders. MISSION welcomes clients in these industries but does not target them.
+- **Certifications:** Advanced ProAdvisor. Certified in QuickBooks Online (Level 1), QuickBooks Desktop (Advanced), QuickBooks Enterprise and QuickBooks Point of Sale, per his Intuit ProAdvisor profile (Dec 2026). Point of Sale is no longer sold, but some businesses still use it. Intuit plans to rename its certifications in January 2027.
+- **Specialties:** KPI dashboards that track inventory turns, gross margins, receivables, payables and key ratios. Cash-flow work, including valuing a business from its cash flows and forecasting and managing cash flow. QuickBooks for complex operations, such as connecting a third-party shipping system to QuickBooks, cleaning up thousands of inventory items, or tracking job costs for an electrical contractor. QuickBooks Desktop to Online migrations, which often take more work than clients expect.
 
 ### Carol A. Onorato
 
@@ -77,29 +78,29 @@ Last updated: October 2026
 
 ## Extended Team
 
-Our extended network of specialists is staffed onto client projects as needed. Expertise across the network covers accounting system design, software engineering, data integration, financial modeling and business consulting.
+Our extended network of specialists is staffed onto client projects as needed. Expertise across the network covers accounting system design, software engineering, data integration, financial modeling and business consulting. Four network members also serve as account managers and lead recurring work: Colleen M. Holler, Deb Lundgren, Michelle Pumphrey and Endra Newell.
 
-- **Sharon L. Aks:** CPA; Co-founder, Simply Financials PLUS
-- **Lynn Foss:** CPA specializing in QuickBooks
-- **Deb Lundgren:** Accountant and Controller
-- **Mary Margaret Poster:** President, Compass Accounting Solutions
-- **Gina Palacio:** Owner, Level and True Accounting Services LLC
-- **Jamie Antonucci:** Owner, Bottom Line Bookkeeping
-- **Endra Newell:** Owner, The Tic and Tie Company LLC
-- **Barbara Bergantz:** Certified QuickBooks ProAdvisor
-- **Alex Pinto:** QuickBooks ProAdvisor, Level 2 Advanced
-- **Colleen M. Holler:** Accounting Professional
-- **Michelle Pumphrey:** Accountant
-- **Stacey Langston:** Professional Accountant
+- **Sharon L. Aks:** CPA; Co-founder, Simply Financials PLUS. Business development partner.
+- **Lynn Foss:** QuickBooks and management consultant; former CPA
+- **Deb Lundgren:** Accountant and Controller. Account manager. Specializes in property management.
+- **Mary Margaret Poster:** President, Compass Accounting Solutions. Takes on difficult projects.
+- **Gina Palacio:** Owner, Level and True Accounting Services LLC. Xero expert, our go-to for Xero work.
+- **Jamie Antonucci:** Owner, Bottom Line Bookkeeping. Reliable on tasks big or small.
+- **Endra Newell:** Owner, The Tic and Tie Company LLC. Account manager. Level 2 Advanced QuickBooks ProAdvisor. Trusted with sensitive, high-stakes engagements.
+- **Barbara Bergantz:** Certified QuickBooks ProAdvisor. QuickBooks master and our strongest trainer.
+- **Alex Pinto:** QuickBooks ProAdvisor, Level 2 Advanced. Excel expert who learns new systems quickly.
+- **Colleen M. Holler:** Accounting Professional. Account manager. Keeps demanding engagements on track.
+- **Michelle Pumphrey:** Accountant. Account manager. Patient and even-keeled, a strong fit for training engagements.
+- **Stacey Langston:** Professional Accountant. Known for fast turnaround.
 - **Ramon Colon**
-- **Kim Mota:** Bookkeeping and Administrative Professional
+- **Kim Mota:** Bookkeeping and Administrative Professional. Long-standing, dedicated member of the team.
 - **Monika Piascik:** Bookkeeping and Accounting Professional
 
 ## Partners and Alliances
 
-- **Intuit:** We resell QuickBooks software products as a secondary reseller. Intuit fulfills orders; we support customers after purchase.
+- **Intuit:** We resell QuickBooks software products as a secondary reseller under a primary reseller; we did not sign directly with Intuit (confirmed by Carol, Nov 2026). Intuit fulfills orders; we support customers after purchase.
 - **Double:** Practice-management and client-portal software we use alongside QuickBooks Online.
-- **Referral partners:** Through our Partner Program (see Products & Offerings).
+- **Referral partners:** Through our referral revenue share (20% revenue share or 50/50 joint venture) and, if still active, our Partner Program. See Products & Offerings.
 
 ## Tools We Use
 
@@ -117,20 +118,20 @@ Last updated: October 2026
 
 ## Snapshot
 
-MISSION is a fully remote bookkeeping, accounting and advisory firm serving established businesses across the US. Bernard Roesch leads it, Carol Onorato runs operations, and Rob James manages the prospect pipeline and onboarding. An extended network of specialists supports the core team. Our client process is strong once a lead arrives, so our focus now is attracting more qualified leads and turning them into booked consultations. We solve complex or specialty QuickBooks problems for small and mid-sized businesses nationwide. Our long-term vision is to become the premier QuickBooks bookkeeping and accounting provider for small and mid-sized businesses, both regionally and nationally. Our people goal is simple: serve the best clients with the best employees.
+MISSION is a fully remote bookkeeping, accounting and advisory firm serving established businesses across the US. Bernard Roesch leads it, Carol Onorato runs operations, and Rob James manages the prospect pipeline and onboarding. An extended network of specialists supports the core team. Our client process is strong once a lead arrives, so our focus now is attracting more qualified leads and turning them into booked consultations. We solve complex or specialty QuickBooks problems for small and mid-sized businesses nationwide. Our long-term vision is to be the go-to bookkeeping, accounting and advisory firm for complex work, such as inventory, operations and nonprofit accounting, for small and mid-sized businesses that use QuickBooks, regionally and nationally. Our people goal is simple: serve the best clients with the best employees.
 
 ## Roles and Responsibilities
 
-- **Bernard P. Roesch:** Sets direction; delivers fractional CFO engagements
-- **Carol A. Onorato:** Runs day-to-day operations
-- **Rob James:** Manages the prospect pipeline, onboards new clients, leads the weekly team meeting, supports marketing
-- **Account managers:** Deliver recurring bookkeeping and accounting work
+- **Bernard P. Roesch:** Sets direction and leads operations. As our QuickBooks expert and solution designer, he plans the approach for each client and coordinates the team and outside specialists. Owns partnerships and association deals, and recruits referral partners. Leads most free consultations. Advises on all client work, while account managers handle review. Delivers fractional CFO engagements.
+- **Carol A. Onorato:** Runs day-to-day operations, including company finance (invoicing and paying bills) and HR. Also reaches out to referral partners.
+- **Rob James:** Manages the prospect pipeline, onboards new clients, leads the weekly team meeting, supports marketing. Leads technology and is the team's go-to for tech questions. Onboards new referral partners. Is taking on more of Bernard's work, including consultations and complex jobs.
+- **Account managers:** Deliver recurring bookkeeping and accounting work and review it before it goes to the client. They bring questions to Bernard directly or in team meetings.
 - **Extended network:** Specialists staffed onto client projects for specific needs
 
 ## How a New Client Comes On Board
 
-1. **First contact:** About 80% of new clients arrive by referral; most of the rest find us through search. Nearly all of them check the website, including the team page, before they call.
-2. **Consultation:** The prospect books a free consultation with Bernard or Rob.
+1. **First contact:** The prospect reaches out to us. Nearly all of them check the website, including the team page, before they call.
+2. **Consultation:** The prospect books a free consultation. Bernard leads most consultations. Rob is taking on more of them.
 3. **Onboarding:** Rob onboards the new client.
 4. **Ongoing work:** Account managers handle recurring bookkeeping and accounting, with specialists added where needed.
 
@@ -143,6 +144,11 @@ MISSION is a fully remote bookkeeping, accounting and advisory firm serving esta
 - **Primary goal:** More qualified leads from established businesses
 - **Growth goal:** Expand advisory work by developing account managers into advisory roles
 - **Capacity:** Fractional CFO work is delivered by Bernard and offered to a limited number of clients
+- **Hiring:** One new hire, an assistant for Rob and the team, planned by about February 2027.
+- **Work we want more of:** Complex work in inventory, operations and nonprofit accounting.
+- **Work we no longer chase:** Small single-account reconciliation jobs (about $200 a month).
+- **What clients and partners trust us with:** Complex books and cleanup, audit prep and tax-ready financials, KPI dashboards and business-health advice. Tax preparers refer clients who need clean books before filing.
+- **Work mix:** About half recurring and half advisory today. Goal: 70% recurring and 30% advisory. We expect AI to shift more of the mix toward advisory over time.
 - **Long-term goal:** Build on QuickBooks with what MISSION offers today, ready to pivot beyond QuickBooks (NetSuite and Microsoft Dynamics for larger clients) and grow advisory as AI takes over routine compliance work
 
 ## Current Priorities
@@ -168,7 +174,7 @@ Use these rules whenever writing or answering on behalf of MISSION.
 10. **End with one clear next step.** Usually: schedule a free consultation.
 11. **Treat drafts as drafts.** Content marked "Draft for review" in this Business DNA isn't final. Don't publish it word for word.
 12. **Name:** Always "MISSION," in capitals. Never "MISSION Accounting" or "Mission QuickBooks."
-13. **QuickBooks and Intuit:** Never call us "QuickBooks consultants"; say "consultants who work on QuickBooks." Never suggest MISSION is part of QuickBooks or Intuit.
+13. **QuickBooks and Intuit:** Never call us "QuickBooks consultants"; say "consultants who work on QuickBooks." Never suggest MISSION is part of QuickBooks or Intuit. Follow the QuickBooks and Intuit Wording Rules in Brand Voice for banned and approved phrases, status claims, the trademark line, prices and ads.
 14. **Taxes:** Never say we prepare or file tax returns. We help clients get their books right, help them find a CPA, and consult with them before the CPA starts.
 15. **Location:** We serve clients nationwide, remotely. Never publish a street address.
 
@@ -193,7 +199,7 @@ MISSION is a bookkeeping, accounting and advisory firm for established businesse
 
 ## Mission
 
-We help established businesses understand their own numbers well enough to run on them, however complicated the operation.
+We help established businesses trust their numbers and use them to run the business, however complicated the operation.
 
 ## Purpose
 
@@ -205,7 +211,7 @@ We specialize in providing business owners and their employees with the tools an
 
 *From our business coach*
 
-- **Mastery:** We've developed a deep understanding and knowledge of QuickBooks, allowing us to be at the forefront of QuickBooks accountants. We will adapt to changes and new capabilities, overcome challenges, and generate unique solutions so we can best serve the small business community.
+- **Mastery:** We've developed a deep understanding and knowledge of QuickBooks, allowing us to be at the forefront of accounting professionals who work on QuickBooks. We will adapt to changes and new capabilities, overcome challenges, and generate unique solutions so we can best serve the small business community.
 - **Customer Centric:** We are effective, efficient, and responsive to our clients' needs, solving complex problems and tailoring our approach to ensure high-quality work, timeliness, and consistency.
 - **Collaborative:** Accounting and bookkeeping are complex and multidisciplinary. To create the best outcomes and work for our clients, we leverage our team's respective skillsets and bases of knowledge.
 - **Honesty & Integrity:** We know our clients turn to us for confidentiality and accuracy when measuring and recording their financial results. To hold our clients' trust, we vow to be truthtellers, reporting results and our efforts without embellishment.
@@ -225,28 +231,30 @@ Clients usually come to us at a turning point:
 - A new owner has taken over
 - The business has outgrown its setup (new location, ecommerce channel, inventory)
 
-We get the books current and accurate, then take over the recurring bookkeeping and accounting, with QuickBooks set up and integrated properly. From there the work can extend into custom reporting, point-of-sale integration, advisory and fractional CFO support.
+We get the books current and accurate, with QuickBooks set up and integrated properly. Many clients then hand us their recurring bookkeeping and accounting. From there the work can extend into custom reporting, point-of-sale integration, advisory and fractional CFO support.
 
-We don't prepare or file tax returns. We help clients get their books right, help them find a CPA, and consult with them before the CPA starts.
+We don't prepare or file tax returns, so we work alongside a client's CPA instead of competing with them. We help clients get their books right, help them find a CPA, and consult with them before the CPA starts.
 
 **What clients walk away with:** Current, trustworthy financials, and a team that knows their system inside and out.
 
 ## Who We Don't Serve
 
 - **Startups and solopreneurs:** We focus on established businesses. Very early-stage companies are better served by a solo bookkeeper.
+- **Very simple businesses:** A small, straightforward operation is usually better served by a solo bookkeeper.
 - **Setup-only shoppers:** We don't serve people who only need a license and want to set it up themselves. Migrations, conversions, and system setups for established businesses are core work.
 
 ## Service Lines
 
-- **Accounting services:** Bookkeeping, accounting, QuickBooks cleanup, QuickBooks setup, custom QuickBooks reporting, QuickBooks training, QuickBooks, QuickBooks Workforce, QuickBooks app integrations, advisory and fractional CFO
-- **QuickBooks products:** QuickBooks Online, Desktop and Enterprise, Intuit Enterprise Suite, QuickBooks Workforce and QuickBooks Payments, all available through MISSION
-- **Partner Program:** Referral partners earn a share of commission on QuickBooks orders they refer
+- **Bookkeeping and Accounting:** Recurring bookkeeping and accounting, QuickBooks cleanup, tax readiness, custom reporting and point-of-sale integration
+- **QuickBooks Setup and Advisory:** QuickBooks setup and migration, app integrations, training and advisory
+- **Fractional CFO:** Senior financial leadership, offered to a limited number of clients
+- **Details:** See Products & Offerings for what each service includes, plus QuickBooks products and the Partner Program
 
 ## The People Behind It
 
-- **Bernard P. Roesch:** Co-founder and Managing Partner. Harvard Business School MBA and Elite-tier ProAdvisor with a background in manufacturing and defense, and more than 20 years of consulting.
+- **Bernard P. Roesch:** Founder and Managing Partner. Harvard Business School MBA and Advanced ProAdvisor with a background in manufacturing and defense, and more than 20 years of consulting.
 - **Carol A. Onorato:** Director of Operations. Level 2 Advanced QuickBooks ProAdvisor with a background in tax preparation, cash management and operations.
-- **Rob James:** Manages the prospect pipeline and onboarding. Level 2 Advanced QuickBooks ProAdvisor.
+- **Rob James:** Leads business development, technology and onboarding. Level 2 Advanced QuickBooks ProAdvisor.
 - **Our extended network:** CPAs, controllers, ProAdvisors and independent accounting firm owners, staffed onto client projects as needed. See the Business Profile for the full list.
 
 <!-- gf:section icp -->
@@ -258,7 +266,7 @@ Last updated: October 2026
 
 ## Snapshot
 
-Our ideal client is an established business doing roughly $1M–$10M a year. Maturity matters more than the exact number. They already run on QuickBooks and have real complexity: inventory, ecommerce, nonprofit accounting rules or multiple entities. For years they've relied on one bookkeeper or a small outside firm. Something has just changed, and now they need a team that can take over quickly, clean things up and keep the books right.
+Our ideal client is an established business doing roughly $1M–$10M a year. Maturity matters more than the exact number. Most already use QuickBooks; others need help moving from spreadsheets or another accounting system. They have real complexity: inventory, ecommerce, nonprofit accounting rules or multiple entities. For years they've relied on one bookkeeper or a small outside firm. Something has just changed, and now they need a team that can take over quickly, clean things up and keep the books right.
 
 ## Profile at a Glance
 
@@ -308,7 +316,7 @@ People usually come to us when one of these happens:
 ## Where They Come From
 
 - **Referrals:** From existing clients and colleagues, our main source of new business (about 80%)
-- **Partner Program:** Referral partners who recommend MISSION
+- **Referral partners:** Accountants, bookkeepers and ProAdvisors who refer clients through our revenue share (see Products & Offerings)
 - **Search:** Owners researching QuickBooks and bookkeeping questions online (about 20%)
 
 ## Who Is Not a Fit
@@ -381,7 +389,7 @@ Last updated: October 2026
 ## QuickBooks Cleanup
 
 - **The promise:** Get behind-on-books businesses current, accurate and ready to file again
-- **Built for:** Businesses that have fallen behind, or inherited messy books after a bookkeeper left
+- **Built for:** Businesses that have fallen behind, or inherited complex books after a bookkeeper left
 
 ## QuickBooks Setup Services
 
@@ -411,7 +419,6 @@ Last updated: October 2026
 **Areas of expertise:**
 
 - Integrated performance measures
-- Long-term forecasting
 - Cash-flow valuation
 - Business-unit planning
 
@@ -433,21 +440,29 @@ Last updated: October 2026
 
 ## QuickBooks Products
 
-- **What it is:** Intuit QuickBooks software, available through MISSION as an Intuit reseller
-- **Products:** QuickBooks Online, QuickBooks Desktop, QuickBooks Enterprise, Intuit Enterprise Suite, QuickBooks Workforce, QuickBooks Payments
+- **What it is:** Intuit QuickBooks software, available through MISSION
+- **Products:** QuickBooks Online, QuickBooks Desktop Enterprise, Intuit Enterprise Suite, QuickBooks Workforce, QuickBooks Payments
 - **How buying works:** Every purchase starts with a conversation, so you get the right product. Intuit fulfills the order; we help with setup and support you afterward.
 - **QuickBooks Payments:** Sign up through MISSION; we help with setup
-- **Why buy through MISSION:** Help choosing the right product (not just the most expensive one), setup after purchase, and often a lower cost
+- **Why buy through MISSION:** Help choosing the right product (not just the most expensive one) and setup after purchase
 - **Pricing:** Call for pricing; prices change often and aren't published
 
 ## Partner Program
 
-- **What it is:** A referral program for people who recommend MISSION
+- **What it is:** A referral program that pays a share of MISSION's Intuit commission on referred QuickBooks orders (MISSION has been asked to confirm it is still active)
 - **Cost to join:** Free, with approval
 - **Commission on referred orders:** 50% of MISSION's Intuit commission on each order
 - **Commission on referred colleagues:** 25% on a referred colleague's first order
 - **Payment schedule:** Monthly
 - **Details:** missionaccountinghelp.com/partners
+
+## Referral Partner Revenue Share
+
+- **What it is:** Two ways for accounting professionals and other partners to bring client projects to MISSION
+- **Option 1, 20% revenue share:** The partner introduces the client. MISSION scopes the work, sends the proposal, signs the engagement, does the work and bills the client. MISSION pays the partner 20% of the project's gross profit, quarterly as the client pays, for as long as MISSION works with that client (renewals, extensions and later projects included).
+- **Option 2, 50/50 joint venture:** The partner keeps the client relationship. The partner writes the proposal with MISSION, signs the client, bills the client and handles follow-up sales. MISSION does the work, joins weekly status meetings and bills the partner monthly. The partner and MISSION split the project's gross profit 50/50.
+- **Internal only:** Do not publish MISSION's labor rates, project costs or the worked examples.
+- **Source:** "MISSION Revenue Share Options," sent by Bernard Roesch, Oct 2026
 
 <!-- gf:section testimonials -->
 ## Testimonials
@@ -524,7 +539,7 @@ Excerpts are taken word for word from the testimonials on missionaccountinghelp.
 ## Proof Points
 
 - **Client tenure:** Several clients have worked with us for 10 years or more, one since 2007. Some recurring clients go back 15–20 years.
-- **Google reviews:** 29 and growing (as of August 2026)
+- **Google reviews:** 31 (as of Oct 2026)
 - **QuickBooks ProAdvisor profile:** About 50 client reviews
 - **Testimonials:** 18 client testimonials on our website
 
@@ -563,23 +578,36 @@ MISSION gives established businesses a bench, not just a bookkeeper. Our core te
 
 We're not a CPA firm, a solo bookkeeper, a stand-alone fractional CFO, or "QuickBooks consultants." We're a high-end team that solves complex financial problems, with the depth that low-cost and offshore options can't offer.
 
-## Three Things That Set Us Apart
+## Five Things That Set Us Apart
 
-### 1. A specialist network, staffed to each client
+### 1. A reputation built over 25+ years
 
-- **What it is:** An extended network of specialists in accounting system design, software engineering, data integration, financial modeling and business consulting, brought onto client projects as needed
-- **Why it matters:** Clients get the right expertise for each problem, not whoever happens to be available
-
-### 2. Deep QuickBooks expertise, plus the software itself
-
-- **What it is:** Multiple Level 2 Advanced QuickBooks ProAdvisors on the core team, a ProAdvisor Elite-certified managing partner, and an Intuit reseller relationship
-- **Why it matters:** Software, setup, integration, point-of-sale, custom reporting and the books themselves, all in one place
-
-### 3. Relationships measured in years
-
-- **What it is:** Clients stay with us for the long term, many for a decade or more
+- **What it is:** More than 25 years in business, about 850 clients served, and clients who stay with us for a decade or more
 - **Proof:** "We have been working with Bernard for over 10 years. He has been terrific." (Jacquie Herz, Jornik Manufacturing)
 - **Proof:** "I have been working with Bernard at MISSION since 2007." (Richard Cipolla, Richard Cipolla Designs)
+- **Proof:** 31 Google reviews (as of Oct 2026) and about 50 client reviews on our QuickBooks ProAdvisor profile
+
+### 2. Rescue work and complex books
+
+- **What it is:** We clean up books that have fallen behind, fix setups that are broken, and take on complex work: inventory, ecommerce, nonprofit rules and multi-entity setups
+- **Why it matters:** Clients get help with the problems other firms avoid or turn away
+
+### 3. Capacity and backup, not one person
+
+- **What it is:** A core team plus an extended network of specialists, with the capacity to take on new clients
+- **Why it matters:** A client's books never depend on a single person. If someone is out, the work continues. A solo bookkeeper can't offer that
+
+### 4. Deep expertise, staffed to each client
+
+- **What it is:** Multiple Level 2 Advanced QuickBooks ProAdvisors on the core team, an Advanced ProAdvisor managing partner, experience across many industries and companies, and skill with QuickBooks Online, Desktop and Enterprise. An extended network of specialists in accounting system design, software engineering, data integration, financial modeling and business consulting joins client projects as needed
+- **Why it matters:** Software, setup, integration, point-of-sale, custom reporting and the books themselves, all in one place, with the right expert on each problem
+
+### 5. Advisory beyond the books
+
+- **What it is:** We help clients use their numbers to make better decisions, through custom reporting, advisory and, for a limited number of clients, fractional CFO support
+- **Why it matters:** Clean books are the start. Clients get a team that helps them act on the numbers
+
+*Based on the five strengths Carol highlighted (Nov 2026): brand and reputation; rescue and complex work; capacity and no single-person dependency; deep expertise; advisory.*
 
 <!-- gf:section case-studies -->
 ## Case Studies
@@ -616,6 +644,13 @@ These client stories are published on our blog. Each entry links to the original
 - **Topic:** Unlocking QuickBooks Enterprise functionality the client wasn't using
 - **Article:** Our QuickBooks Enterprise support article
 - **Link:** https://missionaccountinghelp.com/customers/quickbooks-enterprise-support
+
+## Electrical Contractor: Job Costing and Inventory in QuickBooks
+
+- **Status:** Draft for review. Result to confirm with MISSION before use. Not yet published on the blog.
+- **Industry:** Electrical contracting
+- **Topic:** An operations-heavy QuickBooks setup covering time tracking, orders, landed costs, inventory and job costing
+- **Result:** To confirm
 
 <!-- gf:section visual-identity -->
 ## Visual Identity
@@ -828,6 +863,22 @@ Stock phrases make expert writing sound generic. Leave these out:
 - "Embark on a journey," "propel your business to new heights," "a brighter future"
 - Extended sailing and navigation metaphors (captain, adrift, smooth sailing, uncharted waters)
 
+## QuickBooks and Intuit Wording Rules
+
+Source: Intuit's QuickBooks Solution Provider Program Guide (sent by Carol, Oct 2026; confirmed as the newest version, Nov 2026) and Intuit's Minimum Advertised Price (MAP) policy. Follow these rules in all copy, ads, emails and website pages. Breaking them can put MISSION's reseller status at risk.
+
+- **Banned phrases:** "QuickBooks Bookkeeping," "QuickBooks Bookkeeper," "QuickBooks Accounting," "QuickBooks Accountant," and the same phrases starting with "Independent." Say "bookkeeping and accounting" without "QuickBooks" in front, or "bookkeeping and accounting for businesses that use QuickBooks."
+- **Approved phrases (complete list):** Independent QuickBooks Consulting Professional(s), Independent QuickBooks Consulting Service(s), Independent QuickBooks Training Professional(s), Independent QuickBooks Training Service(s), Independent QuickBooks Setup Services, Certified QuickBooks ProAdvisor, QuickBooks Solution Provider. Use them exactly as written, in plain text. Never use them as a company name, brand name or domain, never put them at the very top of a page, and never attach them to the MISSION logo.
+- **Program status:** Do not claim any Intuit program status yet. This includes "QuickBooks Solution Provider" and the program badge. MISSION is a secondary reseller under a primary reseller, and its right to use the status is not yet confirmed. Never use "Intuit Partner," "QuickBooks Participant" or "Official QuickBooks Solution Provider." Never say or imply that MISSION works for, or on behalf of, Intuit or QuickBooks.
+- **Trademark line:** Any material that names Intuit or QuickBooks needs a trademark notice. The program wording is: "Intuit and QuickBooks are registered trademarks of Intuit Inc. Used with permission under the QuickBooks Solution Provider Program." Confirm the exact wording with MISSION before use.
+- **Names and logos:** Never put QuickBooks, QB, Intuit, Turbo, Mint or ProAdvisor (or parts such as "quick," "intui" or "tuit") in MISSION's name, service names, logo or domain. MISSION's name and logo must be larger than any Intuit mark or badge.
+- **Prices:** Do not advertise prices, discounts, savings or promotions on Intuit products (for example, "lower cost," "save," "% off"). "Call for pricing" is fine. Any price that is shown must meet Intuit's minimum advertised price.
+- **Product names:** Name only current Intuit products. Do not advertise an older version after a new one is out. Say "QuickBooks Desktop Enterprise," not "QuickBooks Desktop." Do not describe QuickBooks Point of Sale as available.
+- **Tax wording:** Intuit's rules say partners may not give tax advice unless they hold the right credential. Do not promise tax advice or tax planning in copy until MISSION confirms who provides it.
+- **Ads and page titles:** Lead with MISSION's name (or an industry descriptor), never with QuickBooks or Intuit, and show a clear visual break between MISSION's name and the software name. Never claim "24/7." Never present paid phone support as the main service.
+- **Search ads:** Do not bid on bare Intuit brand terms (QuickBooks, QB, QBO, QuickBooks Online, QuickBooks Enterprise and similar). Bid only on a brand plus a service (QuickBooks setup, QuickBooks training, QuickBooks implementation). Add "QuickBooks" and "QuickBooks Online" as negative keywords. Visible ad URLs may not contain an Intuit brand in or before the root domain.
+- **Website requirements:** The website must list all of MISSION's services, the territories it serves (US, nationwide) and accurate contact details. Intuit also requires a physical street address on the site; MISSION has been asked about this.
+
 ## Calls to Action
 
 - **Primary:** "Schedule a free consultation"
@@ -836,6 +887,6 @@ Stock phrases make expert writing sound generic. Leave these out:
 
 ## Bylines and Credibility
 
-- **Author:** Bernard Roesch, Co-founder and Managing Partner
+- **Author:** Bernard Roesch, Founder and Managing Partner
 - **Credibility to mention:** Harvard Business School MBA, manufacturing and defense background, 20+ years of consulting, multiple QuickBooks ProAdvisor certifications
 - **Team voice:** Describe the work as a team effort ("our team," "our specialists"), not one person's
